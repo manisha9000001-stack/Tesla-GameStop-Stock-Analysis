@@ -1,5 +1,5 @@
 
-# 📊 Tesla and GameStop Stock & Revenue Analysis
+# 📊 Tesla and GameStop Stock & Revenue Analysis Using Python
 
 ## 📌 Project Overview
 
